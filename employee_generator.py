@@ -28,6 +28,7 @@ def predict_status(
 
     if satisfaction >= 6:
         score += 1
+        #gggg
 
     if work_life_balance >= 6:
         score += 1
