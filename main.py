@@ -1,5 +1,12 @@
 from employee_generator import generate_employees
 from excel_service import save_to_excel
+from insights_service import (
+    department_distribution,
+    gender_distribution,
+    salary_vs_experience,
+    correlation_heatmap,
+    generate_insights
+)
 
 print("\n========== EMPLOYEE AI AUTOMATION ==========\n")
 
@@ -15,3 +22,10 @@ employees = generate_employees(
 
 save_to_excel(employees)
 print("\nEmployees generated successfully!\n")
+
+department_distribution()
+gender_distribution()
+salary_vs_experience()
+correlation_heatmap()
+generate_insights()
+print("Charts Generated Successfully")
