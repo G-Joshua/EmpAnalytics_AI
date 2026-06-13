@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+.vscode/
+
+.env
+
+venv/
+
+data/generated_data/
+
+*.xlsx
